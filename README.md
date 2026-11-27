@@ -33,6 +33,9 @@ cd TinkerHap
 python ./tinkerhap.py --help
 ```
 
+## Rust version
+This fork also contains a multithreaded Rust port with CRAM input and output. See [`rust/README.md`](rust/README.md) for building, usage and how its output compares with the Python tool.
+
 ## Usage
 TinkerHap is executed via command-line arguments. Below are the available options:
 

@@ -1,0 +1,19 @@
+[package]
+name = "tinkerhap"
+version = "1.0.0"
+edition = "2021"
+description = "Read-Based Phasing Algorithm with Integrated Multi-Method Support for Enhanced Accuracy"
+license = "MIT"
+build = "build.rs"
+
+[dependencies]
+anyhow = "1"
+indexmap = "2"
+
+[build-dependencies]
+cc = "1"
+
+[profile.release]
+lto = true
+codegen-units = 1
+debug = 1
